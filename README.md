@@ -1,4 +1,4 @@
-# APLICACIÓN PARA LA GESTIÓN DE MENÚS
+# WEB PHP DE MENUS
 Web que actúa como sistema de despliegue de menús de comidas en el comedor de la Fundación Pablo VI 
 
 Este proyecto permite la **gestión semanal de menús de comida y cena** para la Fundación Pablo VI, mediante una interfaz web intuitiva que permite al personal de cocina **insertar**, **visualizar** y próximamente **editar** los menús diarios y semanales.
