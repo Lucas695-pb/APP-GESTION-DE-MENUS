@@ -7,18 +7,18 @@ Se ha priorizado una interfaz clara, moderna y responsive, con un sistema seguro
 
 ---
 
-## 📌 Funcionalidades principales
+##  Funcionalidades principales
 
-- 📝 Formulario para introducir el menú semanal (comidas y cenas).
-- 📅 Visualización automática del **menú diario** en función de la hora (comida o cena).
-- 📊 Visualización del **menú semanal completo**.
-- 🔐 Sistema de **autenticación** con PHP y sesiones.
-- 🎨 Diseño personalizado con fondo corporativo y colores de la Fundación Pablo VI.
-- 🔁 Sistema preparado para **edición futura** de menús por día.
+-  Formulario para introducir el menú semanal (comidas y cenas).
+-  Visualización automática del **menú diario** en función de la hora (comida o cena).
+-  Visualización del **menú semanal completo**.
+-  Sistema de **autenticación** con PHP y sesiones.
+-  Diseño personalizado con fondo corporativo y colores de la Fundación Pablo VI.
+-  Sistema preparado para **edición futura** de menús por día.
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - **Frontend**: HTML5, CSS3
 - **Backend**: PHP
@@ -28,7 +28,7 @@ Se ha priorizado una interfaz clara, moderna y responsive, con un sistema seguro
 
 ---
 
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 WEB-COMEDOR-FPABLOVI/
 │
@@ -49,7 +49,7 @@ WEB-COMEDOR-FPABLOVI/
 
 ---
 
-## 🔐 Acceso restringido
+##  Acceso restringido
 
 Solo los usuarios autenticados pueden acceder a `index.php` y desde ahí navegar al formulario y a la vista de menús.
 
@@ -58,7 +58,7 @@ La sesión se destruye desde `logout.php`.
 
 ---
 
-## 🧠 Uso
+##  Uso
 
 1. Abrir `http://localhost/WEB-COMEDOR-FPABLOVI/`
 2. Iniciar sesión con las credenciales:
@@ -70,7 +70,7 @@ La sesión se destruye desde `logout.php`.
 
 ---
 
-## 🧩 Estructura de la base de datos (`menu_fundacion`)
+##  Estructura de la base de datos (`menu_fundacion`)
 
 ### Tabla `semanas`
 ```sql
